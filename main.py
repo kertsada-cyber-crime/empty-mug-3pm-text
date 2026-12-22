@@ -4,6 +4,10 @@ Bounty: an empty coffee mug texts its owner at 3 PM, begging for an
 afternoon refill. This program writes that one text -- a single line of
 at most 160 characters -- to /output/entry.txt, deterministically.
 Python 3 standard library only; no network, no randomness.
+
+Entry gate: the text is 1-160 characters, UTF-8, one line, with no
+trailing newline. Determinism: no network, no randomness, no time or
+environment dependence -- every run writes byte-identical output.
 """
 
 import os
